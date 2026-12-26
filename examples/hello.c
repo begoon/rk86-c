@@ -1,0 +1,35 @@
+/* FACTORIALS, RECURSION, STRINGS */
+#DEFINE LIMIT 7
+INT COUNT;
+MAIN()
+[[
+  INT I;
+  I=1;
+  WHILE (I<=LIMIT) [[
+    NUMBER(FACT(I)); PUTCHAR(' '); I++;
+  ]]
+  NEWLINE();
+  TEXT("HELLO, RK86"); NEWLINE();
+  TEXT("CALLS: "); NUMBER(COUNT); NEWLINE();
+  GETCHAR();
+]]
+FACT(N) INT N;
+[[
+  COUNT++;
+  IF (N<2) RETURN 1;
+  RETURN N*FACT(N-1);
+]]
+NUMBER(N) INT N;
+[[
+  IF (N<0) [[ PUTCHAR('-'); N=-N; ]]
+  IF (N/10) NUMBER(N/10);
+  PUTCHAR(N%10+'0');
+]]
+TEXT(P) CHAR *P;
+[[
+  WHILE (*P) PUTCHAR(*P++);
+]]
+NEWLINE()
+[[
+  PUTCHAR('\R'); PUTCHAR('\N');
+]]

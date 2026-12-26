@@ -1,0 +1,36 @@
+/* 8 QUEENS: NUMBER OF SOLUTIONS */
+#DEFINE N 8
+INT ROWS[N],FOUND;
+MAIN()
+[[
+  FOUND=0; PLACE(0); NUMBER(FOUND);
+  GETCHAR();
+]]
+PLACE(COL) INT COL;
+[[
+  INT ROW;
+  IF (COL==N) [[ FOUND++; RETURN; ]]
+  ROW=0;
+  WHILE (ROW<N) [[
+    IF (FREE(COL,ROW)) [[ ROWS[COL]=ROW; PLACE(COL+1); ]]
+    ROW++;
+  ]]
+]]
+FREE(COL,ROW) INT COL,ROW;
+[[
+  INT I,D;
+  I=0;
+  WHILE (I<COL) [[
+    D=ROWS[I]-ROW;
+    IF (D<0) D=-D;
+    IF (D==0) RETURN 0;
+    IF (D==COL-I) RETURN 0;
+    I++;
+  ]]
+  RETURN 1;
+]]
+NUMBER(N1) INT N1;
+[[
+  IF (N1/10) NUMBER(N1/10);
+  PUTCHAR(N1%10+'0');
+]]

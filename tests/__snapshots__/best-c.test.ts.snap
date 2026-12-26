@@ -1,0 +1,252 @@
+// Bun Snapshot v1, https://bun.sh/docs/test/snapshots
+
+exports[`moved routines the session of the original 1`] = `
+[
+  "hello",
+  "0",
+  
+"1 2 6 24 120 720 5040 
+HELLO, RK86
+CALLS: 28
+"
+,
+  
+"N
+si-tekst dawatx ?  ( Y/N )N
+wwedite wid translqcii (1,2,3)
+BEST-C COMPILER
+>3
+
+konec.o{ibok:00
+(bounds) \x07
+programmu zapuskatx ?  ( Y/N )"
+,
+  "sieve",
+  "0",
+  "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 ",
+  
+"N
+si-tekst dawatx ?  ( Y/N )N
+wwedite wid translqcii (1,2,3)
+BEST-C COMPILER
+>3
+
+konec.o{ibok:00
+(bounds) \x07
+programmu zapuskatx ?  ( Y/N )"
+,
+  "queens",
+  "0",
+  "92",
+  
+"N
+si-tekst dawatx ?  ( Y/N )N
+wwedite wid translqcii (1,2,3)
+BEST-C COMPILER
+>3
+
+konec.o{ibok:00
+(bounds) \x07
+programmu zapuskatx ?  ( Y/N )"
+,
+  "0",
+  "-21-2132764-561100011-5-601015622AB15\x1F",
+  "0",
+  "-21-2132764-561100011-5-601015622AB15\x1F",
+  "0",
+  "-21-2132764-561100011-5-601015622AB15\x1F",
+  
+"N
+si-tekst dawatx ?  ( Y/N )N
+wwedite wid translqcii (1,2,3)
+BEST-C COMPILER
+>3
+
+konec.o{ibok:00
+(bounds) \x07
+programmu zapuskatx ?  ( Y/N )"
+,
+  "23",
+  "",
+  "23",
+  "",
+  "23",
+  "",
+  
+"N
+si-tekst dawatx ?  ( Y/N )N
+wwedite wid translqcii (1,2,3)
+BEST-C COMPILER
+>3
+
+konec.o{ibok:23
+(bounds) \x07
+programmu zapuskatx ?  ( Y/N )"
+,
+  "\x1F\x0E\b",
+  
+"M\x0E\bA\x0E\bI\x0E\bN\x0E\b(\x0E\b)\x0E\b
+\x0E\b[\x0E\b[\x0E\b \x0E\bP\x0E\bU\x0E\bT\x0E\bC\x0E\bH\x0E\bA\x0E\bR\x0E\b(\x0E\b'\x0E\bA\x0E\b'\x0E\b)\x0E\b;\x0E\b \x0E\b]\x0E\b]\x0E\b
+\x0E\b    \x0E\b/\x0E\b*\x0E\b \x0E\bE\x0E\bN\x0E\bD\x0E\b \x0E\b*\x0E\b/\x0E\b
+\x0E\b\x1FMAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+*\x1FMAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+*"
+,
+  
+"\x1FMAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+*\f\f\x1A\x18\x18\x18\x19\x1FMAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+*\x07\x07"
+,
+  " * \b* \b\x07 * \b  * \bX",
+  
+"\x1FL \x0E\bP\x0E\bU\x0E\bT\x0E\bC\x0E\bH\x0E\bA\x0E\bR\x0E\b=\x0E\bG\x0E\bE\x0E\bT\x0E\bC\x0E\bH\x0E\bA\x0E\bR\x0E\b
+\x07\x1FMAIN()*
+[[ GETCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x1FL \x0E\bG\x0E\bE\x0E\bT\x0E\bC\x0E\bH\x0E\bA\x0E\bR\x0E\b=\x0E\bP\x0E\bU\x0E\bT\x0E\bC\x0E\bH\x0E\bA\x0E\bR\x0E\b
+\x07\x1FMAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x1FL \x0E\bP\x0E\bU\x0E\bT\x0E\b
+\x1F[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x07\x1FMAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x1FMAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *\x1FMAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *\x1FMAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *\x07\x1F    /* END */*
+X *"
+,
+  
+"\x1FMAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *\f\f                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                \f\x0E\bN\x0E\bE\x0E\bW\x0E\b \x0E\bL\x0E\bI\x0E\bN\x0E\bE\x0E\b
+\x0E\b\x1FNEW LINE*
+MAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x1FNEW LINE*
+MAIN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *\f\f\x1A\x18\x18\x1FNEW LINE*
+MA*
+IN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x1FNEW LINE*
+MA*
+IN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *\f\f\x0E\b\x1FNEW LINE*
+MA*
+IN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x1FO 
+imq:\x0E\bP\x0E\bR\x0E\bO\x0E\bG\x0E\b
+\x1FNEW LINE*
+MA*
+IN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x1FC-EDITOR
+ NEW ?\x1F\x0E\b\x1F*"
+,
+  
+"\x1FI 
+imq:\x0E\bP\x0E\bR\x0E\bO\x0E\bG\x0E\b
+
+imq:PROG\x1FNEW LINE*
+MA*
+IN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x1FV 
+imq:\x0E\bP\x0E\bR\x0E\bO\x0E\bG\x0E\b
+
+imq:PROG\x1FNEW LINE*
+MA*
+IN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x1FM 
+imq:\x0E\bP\x0E\bR\x0E\bO\x0E\bG\x0E\b
+
+imq:PROG\x1FNEW LINE*
+MA*
+IN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *
+NEW LINE*
+MA*
+IN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+  
+"\x1FNEW LINE*
+MA*
+IN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *
+NEW LINE*
+MA*
+IN()*
+[[ PUTCHAR('A'); ]]*
+    /* END */*
+X *"
+,
+]
+`;
