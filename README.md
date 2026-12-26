@@ -18,6 +18,7 @@ just build           # build/best-c.pki, .bin, .lst, .sym
 just verify          # побайтное сравнение с original/C.PKI
 just test            # тесты поведения
 just example queens  # build/queens.pki: компилятор и examples/queens.c в памяти
+just compare         # Small-C, собранный компиляторами из vendor/, против BEST-C
 ```
 
 Нужны [bun](https://bun.sh) и [just](https://just.systems). Ассемблер ставится
@@ -59,6 +60,9 @@ FACT(N) INT N;
 | `original/best-c.bin` | она же без заголовка, 0000–47FF |
 | `examples/` | программы на Си для этого компилятора |
 | `tools/with-text.ts` | компилятор и текст на Си в одном файле `.pki` |
+| `tools/compare.ts` | сравнение с кодом других компиляторов Си для 8080 |
+| `tools/cpm.ts` | CP/M в памяти, в которой они запускаются |
+| `vendor/` | сами эти компиляторы, [источники и лицензии](vendor/README.md) |
 | `docs/COMPILER.md` | настоящий ли это компилятор, язык, отличия от Small-C |
 | `docs/INTERNALS.md` | память, работа сопрограмм, таблицы, код |
 | `docs/SOURCES.md` | источники |

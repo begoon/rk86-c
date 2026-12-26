@@ -23,3 +23,7 @@ test: install
 # build/<name>.pki: the compiler with examples/<name>.c already in memory
 example name="hello": build
     bun tools/with-text.ts examples/{{name}}.c build/{{name}}.pki
+
+# Small-C built by the compilers in vendor/, against BEST-C (needs cc, unzip)
+compare: install
+    bun tools/compare.ts
